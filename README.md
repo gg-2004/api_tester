@@ -1,32 +1,45 @@
 # API Tester - REST API Testing Desktop Application
 
-A Python desktop application for testing REST APIs with a clean, user-friendly GUI interface. Similar to Postman, this tool allows you to send HTTP requests (GET, POST, PUT, DELETE, PATCH) and view responses in a formatted way.
+A modern Python desktop application for testing REST APIs with a clean, user-friendly GUI interface. Similar to Postman, this tool allows you to send HTTP requests (GET, POST, PUT, DELETE, PATCH) and view responses in a formatted way.
+
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Mac%20%7C%20Linux-lightgrey)
 
 ## Features
 
 ### Core Features
-- ✅ **HTTP Methods Support**: GET, POST, PUT, DELETE, PATCH
-- ✅ **Request Configuration**: 
+- **HTTP Methods Support**: GET, POST, PUT, DELETE, PATCH
+- **Request Configuration**: 
   - URL input
   - Custom headers (JSON format)
   - Request body (JSON/text)
-- ✅ **Response Display**:
+- **Response Display**:
   - Status code with color coding
   - Response headers
   - Formatted response body (JSON pretty-print)
   - Request timing
-- ✅ **History Management**:
+- **History Management**:
   - Save request/response history locally (JSON)
   - Load previous requests
   - View history in a separate window
-- ✅ **Export Functionality**:
+- **Export Functionality**:
   - Export response as JSON
   - Export response as TXT
   - Copy response to clipboard
-- ✅ **User-Friendly UI**:
+- **User-Friendly UI**:
   - Clean Tkinter interface
+  - Modern design with color scheme
   - Scrollable text areas
   - Clear button for quick reset
+
+## Screenshots
+
+The application features a modern, intuitive interface with:
+- Blue header bar
+- White content containers
+- Colorful buttons with hover effects
+- Color-coded status indicators (green for success, orange for redirects, red for errors)
 
 ## Installation
 
@@ -36,15 +49,23 @@ A Python desktop application for testing REST APIs with a clean, user-friendly G
 
 ### Setup Steps
 
-1. **Install required dependencies**:
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/gg-2004/api_tester.git
+   cd api_tester
+   ```
+
+2. **Install required dependencies**:
    ```bash
    pip install -r requirements.txt
    ```
 
-2. **Run the application**:
+3. **Run the application**:
    ```bash
    python main.py
    ```
+   
+   Or on Windows, simply double-click `run.bat`
 
 ## Usage
 
@@ -83,7 +104,7 @@ A Python desktop application for testing REST APIs with a clean, user-friendly G
 ### Advanced Features
 
 #### History Management
-- Click "Load History" to view all previous requests
+- Click "History" to view all previous requests
 - Select an entry and click "Load Selected" to populate the form with that request
 - History is automatically saved after each request
 
@@ -107,7 +128,8 @@ api_tester/
 ├── data/
 │   └── history.json        # Request history (auto-created)
 ├── requirements.txt        # Python dependencies
-└── README.md              # This file
+├── README.md              # This file
+└── run.bat                # Windows run script
 ```
 
 ## Technologies Used
@@ -162,6 +184,16 @@ To create a standalone executable using PyInstaller:
 
 3. **Find the executable** in the `dist` folder
 
+## Contributing
+
+Contributions are welcome! Please feel free to submit a Pull Request.
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
 ## Future Enhancements
 
 - [ ] Dark/Light theme toggle
@@ -186,7 +218,27 @@ To create a standalone executable using PyInstaller:
 
 3. **Request timeout**: Increase timeout value in `main_window.py` (currently 30 seconds)
 
+4. **Tkinter not found**: 
+   - Windows: Usually included with Python
+   - Linux: `sudo apt-get install python3-tk`
+   - Mac: Usually included with Python
+
 ## License
 
 This project is open source and available for educational purposes.
 
+## Author
+
+Created as a learning project for Python GUI development and API testing.
+
+## Acknowledgments
+
+- Built with Python and Tkinter
+- Inspired by Postman and similar API testing tools
+- Uses the `requests` library for HTTP requests
+
+---
+
+**Happy API Testing!**
+
+For more information, visit the [GitHub repository](https://github.com/gg-2004/api_tester).
